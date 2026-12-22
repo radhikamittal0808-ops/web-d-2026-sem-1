@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>ID Card</title>
+<style>
+  body {
+    background-color: lightgray;
+    font-family: Arial;
+  }
+
+  .card {
+    width: 300px;
+    height: 480px;
+    background-color: white;
+    border: 2px solid black;
+    border-radius: 15px;
+    margin: 30px auto;
+    padding: 15px;
+    text-align: center;
+  }
+
+  .college {
+    color: darkred;
+    font-size: 28px;
+    font-weight: bold;
+  }
+
+  .sub {
+    color: darkred;
+    font-size: 12px;
+  }
+
+  .photo {
+    width: 120px;
+    height: 140px;
+    background-color: darkred;
+    color: white;
+    margin: 12px auto;
+    line-height: 140px;
+  }
+
+  .name {
+    font-size: 18px;
+    font-weight: bold;
+  }
+
+  .course {
+    font-size: 15px;
+    font-weight: bold;
+    border-bottom: 3px solid navy;
+    padding-bottom: 8px;
+  }
+
+  .details {
+    text-align: left;
+    margin-top: 12px;
+    font-size: 14px;
+    font-weight: bold;
+  }
+
+  .details p {
+    margin: 5px 0px;
+  }
+
+  .registrar {
+    text-align: right;
+    font-size: 12px;
+    margin-top: 25px;
+  }
+</style>
+</head>
+
+<body>
+
+<div class="card">
+  <div class="college">COLLEGE</div>
+  <div class="sub">Sample Institute of Technology</div>
+
+  <div class="photo">PHOTO</div>
+
+  <div class="name">STUDENT NAME</div>
+  <div class="course">B.TECH (ECE)</div>
+
+  <div class="details">
+    <p>ADMISSION NO. : 2026B0000000</p>
+    <p>DOB : 01-01-2005</p>
+    <p>BLOOD GROUP : A+</p>
+    <p>HOSTEL : Yes</p>
+    <p>VALID TILL : 31.07.2030</p>
+  </div>
+
+  <div class="registrar">Registrar</div>
+</div>
+
+</body>
+</html>
