@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pricing Plans</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+
+            min-height: 100vh;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            padding: 20px;
+        }
+
+        /* Main Outer Box */
+
+        .container {
+            width: 100%;
+            max-width: 850px;
+
+            background-color: white;
+            border: 1px solid gray;
+
+            padding: 50px 30px;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 30px;
+        }
+
+        /* Normal Boxes */
+
+        .box {
+            width: 180px;
+            height: 160px;
+
+            background-color: white;
+            border: 1px solid gray;
+
+            text-align: center;
+            padding: 20px 10px;
+        }
+
+        .box h3 {
+            font-size: 20px;
+            margin-bottom: 20px;
+        }
+
+        .box h2 {
+            font-size: 22px;
+            margin-bottom: 15px;
+        }
+
+        .box p {
+            font-size: 14px;
+            margin-bottom: 10px;
+        }
+
+        /* Middle Pro Box */
+
+        .middle {
+            width: 250px;
+            height: 300px;
+
+            background-color: #2878d0;
+            color: white;
+
+            border: 2px solid #155ba8;
+
+            text-align: center;
+            padding: 40px 15px;
+        }
+
+        .middle h3 {
+            font-size: 25px;
+            margin-bottom: 25px;
+        }
+
+        .middle h2 {
+            font-size: 28px;
+            margin-bottom: 25px;
+        }
+
+        .middle p {
+            font-size: 15px;
+            margin-bottom: 15px;
+        }
+
+        /* Responsive Design */
+
+        @media (max-width: 650px) {
+
+            body {
+                padding: 15px;
+            }
+
+            .container {
+                flex-direction: column;
+                width: 100%;
+                padding: 30px 15px;
+                gap: 25px;
+            }
+
+            .box {
+                width: 100%;
+                max-width: 280px;
+                height: 160px;
+            }
+
+            .middle {
+                width: 100%;
+                max-width: 280px;
+                height: 300px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Basic Plan -->
+
+        <div class="box">
+
+            <h3>Basic</h3>
+
+            <h2>Rs. 0</h2>
+
+            <p>1 Project</p>
+            <p>Basic Features</p>
+            <p>Community Support</p>
+
+        </div>
+
+
+        <!-- Pro Plan -->
+
+        <div class="box middle">
+
+            <h3>Pro</h3>
+
+            <h2>Rs. 499</h2>
+
+            <p>10 Projects</p>
+            <p>Advanced Features</p>
+            <p>Email Support</p>
+
+        </div>
+
+
+        <!-- Team Plan -->
+
+        <div class="box">
+
+            <h3>Team</h3>
+
+            <h2>Rs. 999</h2>
+
+            <p>Unlimited Projects</p>
+            <p>All Features</p>
+            <p>Priority Support</p>
+
+        </div>
+
+    </div>
+
+</body>
+
